@@ -1,0 +1,37 @@
+{
+  "name": "@a1local/adpages-audit-badges",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Dependency-free optional audit badge generator for Website QA Score and Local SEO Basics reports.",
+  "bin": {
+    "adpages-audit-badge": "bin/adpages-audit-badge.mjs"
+  },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "sample": "node bin/adpages-audit-badge.mjs --input examples/audit-result.json --format svg"
+  },
+  "keywords": [
+    "audit-badge",
+    "local-seo",
+    "landing-page",
+    "svg",
+    "adpages"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/a1local/adpages-audit-badges.git"
+  },
+  "homepage": "https://github.com/a1local/adpages-audit-badges#readme",
+  "bugs": {
+    "url": "https://github.com/a1local/adpages-audit-badges/issues"
+  },
+  "funding": {
+    "type": "custom",
+    "url": "https://a1local.com.au/extensions/"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
